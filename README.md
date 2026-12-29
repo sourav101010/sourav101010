@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @sourav101010
+- 👋 Hi, I’m @sourav10
 - 📫 How to reach me ...through email
 
 <!---
